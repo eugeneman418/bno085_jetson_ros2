@@ -1,0 +1,3 @@
+bno085_publisher:
+  ros__parameters:
+    update_rate: 10.0  # Update rate in Hz
